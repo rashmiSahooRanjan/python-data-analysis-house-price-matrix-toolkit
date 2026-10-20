@@ -91,6 +91,12 @@ If you prefer a single image named `output_plot.png`, run `module1_data_analysis
 
 ---
 
+## 👨‍💻 Authors
+
+| Name                          | Role      |
+| ----------------------------- | --------- |
+| **Rashmi Ranjan Sahoo** | ML Developer |
+
 If you'd like, I can also:
 
 - Add a real sample output image into `module1_data_analysis/output/charts/` (you can upload one or let me generate a synthetic chart).
